@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NR Store</title>
+  <meta name="description" content="NR Store – moderner Onlineshop mit stilvollem Branding." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Kostenloser Versand ab CHF 50</span>
+      <span>14 Tage Rückgaberecht</span>
+      <span>Sichere Zahlung</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo" aria-label="NR Store Startseite">
+        <div class="logo-mark"><span>N</span><span>R</span></div>
+        <div class="logo-text">STORE</div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#produkte">Shop</a>
+        <a href="#vorteile">Vorteile</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <button id="cart-button" class="cart-button" aria-label="Warenkorb öffnen">
+        Warenkorb <span id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Willkommen bei NR Store</div>
+          <h1>Style, Qualität <span>& Komfort</span></h1>
+          <p>
+            Ein moderner Shop mit starkem Branding, edlem Look und klarer Struktur.
+            Perfekt als Basis für deinen echten Onlineverkauf.
+          </p>
+          <div class="hero-actions">
+            <a href="#produkte" class="btn btn-primary">Jetzt shoppen</a>
+            <a href="#kontakt" class="btn btn-secondary">Kontakt</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-product-card">
+            <div class="hero-badge">NR Collection</div>
+            <div class="hero-shirt">
+              <div class="shirt-logo">
+                <div class="shirt-nr"><span>N</span><span>R</span></div>
+                <div class="shirt-store">STORE</div>
+              </div>
+            </div>
+            <div class="hero-glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="vorteile" class="usp-section">
+      <div class="container usp-grid">
+        <div class="usp-card">
+          <h3>Kostenloser Versand</h3>
+          <p>Ab CHF 50 Bestellwert direkt sichtbar kommuniziert.</p>
+        </div>
+        <div class="usp-card">
+          <h3>Sichere Zahlung</h3>
+          <p>TWINT ist prominent als Zahlungsmöglichkeit eingebunden.</p>
+        </div>
+        <div class="usp-card">
+          <h3>Modernes Branding</h3>
+          <p>Schwarz, Weiss und Gold für einen hochwertigen Markenauftritt.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="produkte" class="products-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Beliebte Produkte</h2>
+            <p>Demo-Produkte im NR Store Stil.</p>
+          </div>
+          <input id="search" type="text" placeholder="Produkte suchen..." />
+        </div>
+
+        <div id="product-grid" class="product-grid"></div>
+      </div>
+    </section>
+
+    <section class="payment-section">
+      <div class="container payment-box">
+        <div class="payment-title">Sichere Zahlungsmöglichkeiten</div>
+        <div class="payment-list">
+          <div class="pay-pill twint">TWINT</div>
+          <div class="pay-pill">VISA</div>
+          <div class="pay-pill">Mastercard</div>
+          <div class="pay-pill">Apple Pay</div>
+          <div class="pay-pill">PayPal</div>
+        </div>
+        <p class="payment-note">
+          Hinweis: TWINT ist in dieser Version als sichtbare Zahlungsoption integriert. Für echte Zahlungen braucht es noch eine technische Anbindung.
+        </p>
+      </div>
+    </section>
+
+    <section id="kontakt" class="contact-section">
+      <div class="container contact-box">
+        <div>
+          <h2>Bereit für den nächsten Schritt?</h2>
+          <p>
+            Als Nächstes können wir echte Produkte, Domain, Checkout und eine reale Zahlungsanbindung einbauen.
+          </p>
+        </div>
+        <a class="btn btn-primary" href="mailto:info@example.com">Kontakt aufnehmen</a>
+      </div>
+    </section>
+  </main>
+
+  <aside id="cart-drawer" class="cart-drawer hidden">
+    <div class="cart-panel">
+      <div class="cart-head">
+        <h3>Dein Warenkorb</h3>
+        <button id="close-cart" class="icon-button" aria-label="Warenkorb schliessen">✕</button>
+      </div>
+
+      <div id="cart-items" class="cart-items"></div>
+
+      <div class="cart-summary">
+        <div><span>Zwischensumme</span><strong id="subtotal">CHF 0</strong></div>
+        <div><span>Versand</span><strong id="shipping">CHF 0</strong></div>
+        <div class="total-row"><span>Total</span><strong id="total">CHF 0</strong></div>
+        <button class="btn btn-primary full">Zur Kasse</button>
+        <div class="cart-twint-note">Zahlungsmöglichkeit: TWINT</div>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo footer-logo" aria-label="NR Store Startseite">
+          <div class="logo-mark"><span>N</span><span>R</span></div>
+          <div class="logo-text">STORE</div>
+        </a>
+        <p class="footer-copy">
+          NR Store steht für moderne Produkte, starke Optik und ein hochwertiges Einkaufserlebnis.
+        </p>
+      </div>
+
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#produkte">Alle Produkte</a></li>
+          <li><a href="#produkte">Hoodies</a></li>
+          <li><a href="#produkte">T-Shirts</a></li>
+          <li><a href="#produkte">Accessoires</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Informationen</h4>
+        <ul>
+          <li><a href="#kontakt">Über uns</a></li>
+          <li><a href="#kontakt">Versand</a></li>
+          <li><a href="#kontakt">Datenschutz</a></li>
+          <li><a href="#kontakt">AGB</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Zahlung</h4>
+        <ul>
+          <li>TWINT</li>
+          <li>VISA</li>
+          <li>Mastercard</li>
+          <li>PayPal</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">© 2026 NR Store. Alle Rechte vorbehalten.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
